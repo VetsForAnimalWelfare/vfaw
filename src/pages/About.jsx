@@ -67,7 +67,7 @@ const About = () => {
       name: 'Anisha Ranabhat',
       role: 'Vice-President',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Anisha Ranabhat.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/anisha.png',
     },
     {
       name: 'Bibas Tharu',
