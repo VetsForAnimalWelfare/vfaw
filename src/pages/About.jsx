@@ -166,7 +166,7 @@ const About = () => {
       name: 'Dipendra Joshi',
       role: 'Animal Welfare Wing',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Dipendra Joshi.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/dipendra.png',
     },
     {
       name: 'Arpita Thapa',
