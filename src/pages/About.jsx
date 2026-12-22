@@ -106,7 +106,7 @@ const About = () => {
       name: 'Mohan Karki',
       role: 'Treasurer',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Mohan Karki.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/mohan.png',
     },
     {
       name: 'Jageshwor Yadav',
