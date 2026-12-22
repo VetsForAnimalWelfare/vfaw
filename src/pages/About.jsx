@@ -124,19 +124,19 @@ const About = () => {
       name: 'Bipin Dahal',
       role: 'Jr.Board Member',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Bipin Dahal.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/bipin.png',
     },
     {
       name: 'Bal Krishna Acharya',
       role: 'Jr.Board Member',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Bal Krishna Acharya.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/balkrishana.png',
     },
     {
       name: 'Bibash Lamichhane',
       role: 'Social Media Wing',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Bibash Lamichhane.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Bibash.png',
     },
     {
       name: 'Samip Acharya',
