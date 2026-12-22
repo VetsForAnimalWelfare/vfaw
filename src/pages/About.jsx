@@ -118,7 +118,7 @@ const About = () => {
       name: 'Janak Raj Joshi',
       role: 'Jr.Board Member',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/jjphoto.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/janak.png',
     },
     {
       name: 'Bipin Dahal',
