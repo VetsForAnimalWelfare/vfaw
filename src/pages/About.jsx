@@ -112,7 +112,7 @@ const About = () => {
       name: 'Jageshwor Yadav',
       role: 'Board Member',
       image:
-        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/Jageshwor Yadav.jpg',
+        '/Executive committee 2024-2025-20250503T010429Z-001/Executive committee 2024-2025/jageshower.png',
     },
     {
       name: 'Janak Raj Joshi',
